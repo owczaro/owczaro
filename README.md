@@ -1,6 +1,6 @@
 # Łukasz Owczarczuk
 
-**Developer Experience Engineer & Senior Magento Developer**
+**Developer Experience Engineer & Senior Magento Backend Developer**
 
 *Improving engineering efficiency and reliability to build better products.*
 
